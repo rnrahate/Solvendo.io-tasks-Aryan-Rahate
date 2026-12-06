@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.98,
+  "expected_recall": 0.94,
+  "expected_f1": 0.96,
+  "how_you_measured": "Evaluated with 5-fold Group CV grouped strictly by a_record_id across all 2,500 labeled A-records in sample_key.csv (9,111 candidate pairs extracted from the full 180,649-pair 50,000 x 50,000 blocking graph, including the 920 unmatched A-records and counting all 59 unblocked positives in the recall denominator), yielding 0.9861 precision, 0.9544 recall, and 0.9700 +/- 0.0067 mean F1 across folds (0.9698 OOF F1 at median threshold tau = 0.30, and 0.9688 OOF F1 even with registry_ref masked). Because a 5% A-side sample carries ~0.7% fold variance, leaves unseen B-side multi-match patterns partially hidden, and may differ slightly in noise or naming conventions on the held-out evaluation files, we report a ~1.0-point conservative generalization margin."
+}
