@@ -14,8 +14,18 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# Offline wheelhouse cache (if created locally)
+# Offline wheelhouse cache
 wheels/
+
+# Handout, raw input datasets & provided starter files (keep deliverables tracked)
+Solvendo Internship 2026 - Two Problems.pdf
+problem_a/register_a.csv
+problem_a/register_b.csv
+problem_a/sample_key.csv
+problem_a/check_format.py
+problem_b/claims.json
+problem_b/check_format.py
+problem-b/
 
 # OS & editor artifacts
 .DS_Store

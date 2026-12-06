@@ -1,0 +1,5 @@
+{
+  "expected_correct": 28.59,
+  "expected_brier": 0.086,
+  "how_you_measured": "Evaluated all 30 geopolitical claims as of 2026-12-04 against primary official records (UN Treaty Collection depositary pages and notifications, NATO member/enlargement records, WTO membership rosters, certified treaty texts, and UN/IAEA documents) and calibrated each confidence c in [0.34, 1.0] to evidentiary certainty under the three-option Brier scoring rule. Summing confidences yields expected_correct = 28.59 and average expected Brier score = 0.0860, while accounting for minor uncertainty around late-2026 depositary updates, unpublicized records, and exact date/detail verification."
+}
